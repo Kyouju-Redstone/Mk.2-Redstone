@@ -452,10 +452,10 @@
         },
         {
             "when": {
-                "instrument": "bass"
+                "instrument": "basedrum"
             },
             "apply": {
-                "model": "block/note_block/instrument/bass"
+                "model": "block/note_block/instrument/basedrum"
             }
         },
         {
@@ -476,18 +476,10 @@
         },
         {
             "when": {
-                "instrument": "basedrum"
+                "instrument": "bass"
             },
             "apply": {
-                "model": "block/note_block/instrument/basedrum"
-            }
-        },
-        {
-            "when": {
-                "instrument": "bell"
-            },
-            "apply": {
-                "model": "block/note_block/instrument/bell"
+                "model": "block/note_block/instrument/bass"
             }
         },
         {
@@ -500,10 +492,10 @@
         },
         {
             "when": {
-                "instrument": "chime"
+                "instrument": "bell"
             },
             "apply": {
-                "model": "block/note_block/instrument/chime"
+                "model": "block/note_block/instrument/bell"
             }
         },
         {
@@ -512,6 +504,14 @@
             },
             "apply": {
                 "model": "block/note_block/instrument/guitar"
+            }
+        },
+        {
+            "when": {
+                "instrument": "chime"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/chime"
             }
         },
         {
@@ -572,10 +572,98 @@
         },
         {
             "when": {
+                "instrument": "trumpet"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/trumpet"
+            }
+        },
+        {
+            "when": {
+                "instrument": "trumpet_exposed"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/trumpet_exposed"
+            }
+        },
+        {
+            "when": {
+                "instrument": "trumpet_weathered"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/trumpet_weathered"
+            }
+        },
+        {
+            "when": {
+                "instrument": "trumpet_oxidized"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/trumpet_oxidized"
+            }
+        },
+        {
+            "when": {
                 "instrument": "harp"
             },
             "apply": {
                 "model": "block/note_block/instrument/harp"
+            }
+        },
+        {
+            "when": {
+                "instrument": "zombie"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/zombie"
+            }
+        },
+        {
+            "when": {
+                "instrument": "skeleton"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/skeleton"
+            }
+        },
+        {
+            "when": {
+                "instrument": "creeper"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/creeper"
+            }
+        },
+        {
+            "when": {
+                "instrument": "dragon"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/dragon"
+            }
+        },
+        {
+            "when": {
+                "instrument": "wither_skeleton"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/wither_skeleton"
+            }
+        },
+        {
+            "when": {
+                "instrument": "piglin"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/piglin"
+            }
+        },
+        {
+            "when": {
+                "instrument": "custom_head"
+            },
+            "apply": {
+                "model": "block/note_block/instrument/custom_head"
             }
         }
     ]
